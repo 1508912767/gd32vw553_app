@@ -1,0 +1,3368 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "gd32vw553_app.elf"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 98,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 122,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 419,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : " -march=rv32imafcbp -mabi=ilp32f -mcmodel=medlow -msave-restore -msmall-data-limit=8 -ffunction-sections -fdata-sections -fno-common -Og -g -gdwarf-2 -g -std=gnu11"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 2,
+					"define" : "CFG_RTOS"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "PLATFORM_OS_FREERTOS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/arch"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/arch/boot"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/arch/lib"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/arch/ll"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/arch/compiler"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/reg"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/raw_flash"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/qspi_flash"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/dma"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/time"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/trng"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/uart"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/spi"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/spi_i2s"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/nvds"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/rf"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/gd32vw55x"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/NMSIS/Core/Include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/NMSIS/DSP/Include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/NMSIS/DSP/Include/dsp"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/GD32VW55x_standard_peripheral"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/GD32VW55x_standard_peripheral/Include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/rtos/rtos_wrapper"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/rtos/FreeRTOS/Source/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/rtos/FreeRTOS/Source/portable/riscv32"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/rtos/FreeRTOS/config"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/iperf3"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/iperf"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/lwip-2.2.0/src/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/lwip-2.2.0/src/include/compat/posix"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/lwip-2.2.0/src/include/lwip"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/lwip-2.2.0/src/include/lwip/apps"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/lwip-2.2.0/port"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/libcoap/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/libcoap/port"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/wifi_manager"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/wifi_manager/wpas"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/FatFS/port"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/FatFS/src"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/mbedtls/mbedtls-3.6.2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/mbedtls/mbedtls-3.6.2/library"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/mbedtls/mbedtls-3.6.2/tests/include/spe"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/app"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/profile"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/profile/datatrans"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/profile/dis"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/profile/sample"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/profile/throughput"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/profile/bas"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/profile/ota"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/util/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/app"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/app/mqtt_app"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/config"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ROM-EXPORT/bootloader"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ROM-EXPORT/halcomm"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ROM-EXPORT/symbol"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/blesw/src/export"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/macsw/export"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/macsw/import"
+				}
+			],
+			"language" : "C",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "11"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				39,
+				40,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				78,
+				79,
+				80,
+				81,
+				82,
+				83,
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96,
+				97,
+				98,
+				99,
+				100,
+				101,
+				102,
+				103,
+				104,
+				105,
+				106,
+				107,
+				108,
+				109,
+				110,
+				111,
+				112,
+				113,
+				114,
+				115,
+				116,
+				117,
+				118,
+				119,
+				120,
+				121,
+				122,
+				123,
+				124,
+				125,
+				126,
+				127,
+				128,
+				129,
+				130,
+				131,
+				132,
+				133,
+				134,
+				135,
+				136,
+				137,
+				138,
+				139,
+				140,
+				141,
+				142,
+				143,
+				144,
+				145,
+				146,
+				147,
+				148,
+				149,
+				150,
+				151,
+				152,
+				153,
+				154,
+				155,
+				156,
+				157,
+				158,
+				159,
+				160,
+				161,
+				162,
+				163,
+				164,
+				165,
+				166,
+				167,
+				168,
+				169,
+				170,
+				171,
+				172,
+				173,
+				174,
+				175,
+				176,
+				177,
+				178,
+				179,
+				180,
+				181,
+				182,
+				183,
+				184,
+				185,
+				186,
+				187,
+				188,
+				189,
+				190,
+				191,
+				192,
+				193,
+				194,
+				195,
+				196,
+				197,
+				198,
+				199,
+				200,
+				201,
+				202,
+				203,
+				204,
+				205,
+				206,
+				207,
+				208,
+				209,
+				210,
+				211,
+				212,
+				213,
+				214,
+				215,
+				216,
+				217,
+				218,
+				219,
+				220,
+				221,
+				222,
+				223,
+				224,
+				225,
+				226,
+				227,
+				228,
+				229,
+				230,
+				231,
+				232,
+				233,
+				234,
+				235,
+				236,
+				237,
+				238,
+				239,
+				240,
+				241,
+				242,
+				243,
+				244,
+				245,
+				246,
+				247,
+				248,
+				249,
+				250,
+				251,
+				252,
+				253,
+				254,
+				255,
+				256,
+				257,
+				258,
+				259,
+				260,
+				261,
+				262,
+				263,
+				264,
+				265,
+				266,
+				267,
+				268,
+				269,
+				270,
+				271,
+				272,
+				273,
+				274,
+				275,
+				276,
+				277,
+				278,
+				279,
+				280,
+				281,
+				282,
+				283,
+				284,
+				285,
+				286,
+				287,
+				288,
+				289,
+				290,
+				291,
+				292,
+				293,
+				294,
+				295,
+				296,
+				297,
+				298,
+				299,
+				300,
+				301,
+				302,
+				303,
+				304,
+				305,
+				306,
+				307,
+				308,
+				309,
+				310,
+				311,
+				312,
+				313,
+				314,
+				315,
+				316,
+				317,
+				318,
+				319,
+				320,
+				321,
+				322,
+				323,
+				324,
+				325,
+				326,
+				327,
+				328,
+				329,
+				330,
+				331,
+				332,
+				333,
+				334
+			]
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : " -march=rv32imafcbp -mabi=ilp32f -mcmodel=medlow -msave-restore -msmall-data-limit=8 -ffunction-sections -fdata-sections -fno-common -Og -g -gdwarf-2 -x assembler-with-cpp -MMD -MP -g"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 2,
+					"define" : "CFG_RTOS"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "PLATFORM_OS_FREERTOS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/arch"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/arch/boot"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/arch/lib"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/arch/ll"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/arch/compiler"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/reg"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/raw_flash"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/qspi_flash"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/dma"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/time"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/trng"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/uart"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/spi"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/spi_i2s"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/nvds"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/src/rf"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/gd32vw55x"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/NMSIS/Core/Include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/NMSIS/DSP/Include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/riscv/NMSIS/DSP/Include/dsp"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/GD32VW55x_standard_peripheral"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/platform/GD32VW55x_standard_peripheral/Include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/rtos/rtos_wrapper"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/rtos/FreeRTOS/Source/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/rtos/FreeRTOS/Source/portable/riscv32"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/rtos/FreeRTOS/config"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/iperf3"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/iperf"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/lwip-2.2.0/src/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/lwip-2.2.0/src/include/compat/posix"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/lwip-2.2.0/src/include/lwip"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/lwip-2.2.0/src/include/lwip/apps"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/lwip-2.2.0/port"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/libcoap/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/lwip/libcoap/port"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/wifi_manager"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/wifi_manager/wpas"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/FatFS/port"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/FatFS/src"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/mbedtls/mbedtls-3.6.2/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/mbedtls/mbedtls-3.6.2/library"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/mbedtls/mbedtls-3.6.2/tests/include/spe"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/app"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/profile"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/profile/datatrans"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/profile/dis"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/profile/sample"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/profile/throughput"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/profile/bas"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ble/profile/ota"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/util/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/app"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/app/mqtt_app"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/config"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ROM-EXPORT/bootloader"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ROM-EXPORT/halcomm"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/ROM-EXPORT/symbol"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/blesw/src/export"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/macsw/export"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/macsw/import"
+				}
+			],
+			"language" : "ASM",
+			"sourceIndexes" : 
+			[
+				38,
+				41,
+				77
+			]
+		}
+	],
+	"id" : "gd32vw553_app::@6890427a1f51a3e7e1df",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-march=rv32imafcbp -mabi=ilp32f -mcmodel=medlow -msave-restore -msmall-data-limit=8 -ffunction-sections -fdata-sections -fno-common -Og -g -gdwarf-2 -g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "-LC:\\Users\\chuan\\Desktop\\GD32VW553\\gd32vw553_app\\lib",
+				"role" : "libraryPath"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "-LC:\\Users\\chuan\\Desktop\\GD32VW553\\gd32vw553_app\\platform\\riscv\\NMSIS\\Library\\DSP\\GCC",
+				"role" : "libraryPath"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lble",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lrftest",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lrf",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lwifi",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lwpas",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lm",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-lnmsis_dsp_rv32imafcbp",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-liperf3",
+				"role" : "libraries"
+			}
+		],
+		"language" : "C"
+	},
+	"name" : "gd32vw553_app",
+	"nameOnDisk" : "gd32vw553_app.elf",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				39,
+				40,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				78,
+				79,
+				80,
+				81,
+				82,
+				83,
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96,
+				97,
+				98,
+				99,
+				100,
+				101,
+				102,
+				103,
+				104,
+				105,
+				106,
+				107,
+				108,
+				109,
+				110,
+				111,
+				112,
+				113,
+				114,
+				115,
+				116,
+				117,
+				118,
+				119,
+				120,
+				121,
+				122,
+				123,
+				124,
+				125,
+				126,
+				127,
+				128,
+				129,
+				130,
+				131,
+				132,
+				133,
+				134,
+				135,
+				136,
+				137,
+				138,
+				139,
+				140,
+				141,
+				142,
+				143,
+				144,
+				145,
+				146,
+				147,
+				148,
+				149,
+				150,
+				151,
+				152,
+				153,
+				154,
+				155,
+				156,
+				157,
+				158,
+				159,
+				160,
+				161,
+				162,
+				163,
+				164,
+				165,
+				166,
+				167,
+				168,
+				169,
+				170,
+				171,
+				172,
+				173,
+				174,
+				175,
+				176,
+				177,
+				178,
+				179,
+				180,
+				181,
+				182,
+				183,
+				184,
+				185,
+				186,
+				187,
+				188,
+				189,
+				190,
+				191,
+				192,
+				193,
+				194,
+				195,
+				196,
+				197,
+				198,
+				199,
+				200,
+				201,
+				202,
+				203,
+				204,
+				205,
+				206,
+				207,
+				208,
+				209,
+				210,
+				211,
+				212,
+				213,
+				214,
+				215,
+				216,
+				217,
+				218,
+				219,
+				220,
+				221,
+				222,
+				223,
+				224,
+				225,
+				226,
+				227,
+				228,
+				229,
+				230,
+				231,
+				232,
+				233,
+				234,
+				235,
+				236,
+				237,
+				238,
+				239,
+				240,
+				241,
+				242,
+				243,
+				244,
+				245,
+				246,
+				247,
+				248,
+				249,
+				250,
+				251,
+				252,
+				253,
+				254,
+				255,
+				256,
+				257,
+				258,
+				259,
+				260,
+				261,
+				262,
+				263,
+				264,
+				265,
+				266,
+				267,
+				268,
+				269,
+				270,
+				271,
+				272,
+				273,
+				274,
+				275,
+				276,
+				277,
+				278,
+				279,
+				280,
+				281,
+				282,
+				283,
+				284,
+				285,
+				286,
+				287,
+				288,
+				289,
+				290,
+				291,
+				292,
+				293,
+				294,
+				295,
+				296,
+				297,
+				298,
+				299,
+				300,
+				301,
+				302,
+				303,
+				304,
+				305,
+				306,
+				307,
+				308,
+				309,
+				310,
+				311,
+				312,
+				313,
+				314,
+				315,
+				316,
+				317,
+				318,
+				319,
+				320,
+				321,
+				322,
+				323,
+				324,
+				325,
+				326,
+				327,
+				328,
+				329,
+				330,
+				331,
+				332,
+				333,
+				334
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				38,
+				41,
+				77
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "app/atcmd.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "app/cmd_shell.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "app/iperf.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "app/iperf3_main.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "app/main.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "app/ota_demo.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "app/ping.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/port/client-coap.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/port/server-coap.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_adc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_cau.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_cau_aes.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_cau_des.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_cau_tdes.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_crc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_dbg.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_dma.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_eclic.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_efuse.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_exti.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_fmc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_fwdgt.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_gpio.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_hau.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_hau_sha_md5.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_i2c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_pkcau.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_pmu.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_qspi.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_rcu.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_rtc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_spi.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_syscfg.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_timer.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_trng.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_usart.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/GD32VW55x_standard_peripheral/Source/gd32vw55x_wwdgt.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/riscv/arch/lib/lib_hook.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 1,
+			"path" : "platform/riscv/env/entry.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/riscv/env/env_init.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/riscv/env/handlers.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 1,
+			"path" : "platform/riscv/env/start.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/riscv/gd32vw55x/gd32vw55x_it.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/riscv/gd32vw55x/system_gd32vw55x.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/dma/dma.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/dsp.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/gd32vw55x_platform.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/init_rom.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/nvds/nvds_flash.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/plf_assert.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/qspi_flash/qspi_flash_api.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/raw_flash/raw_flash_api.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/spi/spi.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/spi_i2s/spi_i2s.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/time/systime.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/trng/trng.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/uart/ble_uart.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/uart/log_uart.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/uart/trace_uart.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/uart/uart.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "platform/src/wakelock.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "util/src/aes_ecb.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "util/src/cJSON.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "util/src/crc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "util/src/cyclic_buffer.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "util/src/debug_print.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "util/src/dlist.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "util/src/slist.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "util/src/trace_ext.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "util/src/user_setting.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "util/src/util.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "rtos/FreeRTOS/Source/croutine.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "rtos/FreeRTOS/Source/event_groups.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "rtos/FreeRTOS/Source/list.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "rtos/FreeRTOS/Source/portable/Common/tickless_sleep.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "rtos/FreeRTOS/Source/portable/MemMang/heap_4.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "rtos/FreeRTOS/Source/portable/riscv32/port.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 1,
+			"path" : "rtos/FreeRTOS/Source/portable/riscv32/portasm.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "rtos/FreeRTOS/Source/queue.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "rtos/FreeRTOS/Source/stream_buffer.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "rtos/FreeRTOS/Source/tasks.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "rtos/FreeRTOS/Source/timers.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "rtos/rtos_wrapper/wrapper_freertos.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/profile/bas/ble_bass.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/profile/ble_profile_utils.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/profile/datatrans/ble_datatrans_cli.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/profile/datatrans/ble_datatrans_srv.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/profile/dis/ble_diss.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/profile/ota/ble_ota_cli.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/profile/ota/ble_ota_srv.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/profile/sample/ble_sample_cli.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/profile/sample/ble_sample_srv.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/profile/throughput/ble_throughput_cli.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/profile/throughput/ble_throughput_srv.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "FatFS/port/fatfs.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "FatFS/src/diskio.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "FatFS/src/ff.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "FatFS/src/ffsystem.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "FatFS/src/ffunicode.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/demo/lwip_sockets_demo.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/port/dhcpd.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/port/dnsd.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/port/httpd_post.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/port/sys_arch.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/port/wifi_netif.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/api/api_lib.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/api/api_msg.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/api/err.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/api/netbuf.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/api/netdb.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/api/netifapi.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/api/sockets.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/api/tcpip.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/apps/altcp_tls/altcp_tls_mbedtls.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/apps/altcp_tls/altcp_tls_mbedtls_mem.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/apps/http/fs.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/apps/http/httpd.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/apps/lwiperf/lwiperf.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/apps/mqtt/mqtt.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/apps/mqtt/mqtt5.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/altcp_alloc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/altcp_tcp.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/def.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/dns.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/inet_chksum.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/init.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ip.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv4/autoip.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv4/dhcp.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv4/etharp.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv4/icmp.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv4/igmp.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv4/ip4.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv4/ip4_addr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv4/ip4_frag.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv6/dhcp6.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv6/ethip6.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv6/icmp6.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv6/inet6.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv6/ip6.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv6/ip6_addr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv6/ip6_frag.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv6/mld6.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/ipv6/nd6.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/mem.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/memp.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/netif.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/pbuf.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/raw.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/stats.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/sys.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/tcp.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/tcp_in.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/tcp_out.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/timeouts.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/core/udp.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/lwip-2.2.0/src/netif/ethernet.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "wifi_manager/wifi_eloop.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "wifi_manager/wifi_init.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "wifi_manager/wifi_management.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "wifi_manager/wifi_net_ip.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "wifi_manager/wifi_netlink.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "wifi_manager/wifi_softap_provisioning.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "wifi_manager/wifi_vif.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "wifi_manager/wifi_wpa.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_address.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_asn1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_async.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_block.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_cache.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_debug.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_dtls.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_encode.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_event.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_hashkey.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_io.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_io_lwip.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_layers.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_mem.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_net.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_netif.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_notls.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_option.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_pdu.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_prng.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_resource.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_session.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_str.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_subscribe.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_tcp.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_threadsafe.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_time.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_uri.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "lwip/libcoap/src/coap_ws.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_adapter_mgr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_adv_mgr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_bass.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_blue_courier_link.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_blue_courier_prot.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_cmd.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_conn_mgr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_cscss.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_datatrans_srv.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_dev_mgr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_dfu_cli.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_dfu_srv.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_diss.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_flash.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_gatt_bqb.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_http_proxy_client.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_http_proxy_server.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_iso_mgr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_l2cap.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_list_mgr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_per_sync_mgr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_prox_monitor.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_prox_rpt.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_scan_mgr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_sec_mgr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/app_virtual_hci.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/ble_init.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "ble/app/virtual_hci.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/demo/ssl_certs.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/demo/ssl_client.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/aes.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/aes_alt.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/aesce.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/aesni.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/aria.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/asn1parse.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/asn1write.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/base64.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/bignum.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/bignum_core.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/bignum_mod.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/bignum_mod_raw.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/block_cipher.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/camellia.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ccm.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/chacha20.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/chachapoly.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/cipher.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/cipher_wrap.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/cmac.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/constant_time.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ctr_drbg.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/debug.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/des.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/des_alt.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/dhm.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ecdh.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ecdsa.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ecjpake.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ecp.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ecp_curves.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ecp_curves_new.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/entropy.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/entropy_poll.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/error.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/gcm.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/hkdf.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/hmac_drbg.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/lmots.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/lms.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/md.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/md5.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/memory_buffer_alloc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/mps_reader.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/mps_trace.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/net_sockets.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/nist_kw.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/oid.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/padlock.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/pem.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/pk.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/pk_ecc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/pk_wrap.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/pkcs12.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/pkcs5.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/pkcs7.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/pkparse.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/pkwrite.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/platform.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/platform_util.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/poly1305.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_crypto.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_crypto_aead.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_crypto_cipher.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_crypto_client.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_crypto_driver_wrappers_no_static.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_crypto_ecp.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_crypto_ffdh.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_crypto_hash.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_crypto_mac.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_crypto_pake.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_crypto_rsa.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_crypto_se.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_crypto_slot_management.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_crypto_storage.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_its_file.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/psa_util.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ripemd160.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/rsa.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/rsa_alt_helpers.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/sha1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/sha256.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/sha256_alt.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/sha3.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/sha512.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ssl_cache.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ssl_ciphersuites.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ssl_client.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ssl_cookie.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ssl_debug_helpers_generated.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ssl_msg.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ssl_ticket.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ssl_tls.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ssl_tls12_client.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ssl_tls12_server.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ssl_tls13_client.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ssl_tls13_generic.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ssl_tls13_keys.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/ssl_tls13_server.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/threading.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/timing.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/version.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/version_features.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/x509.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/x509_create.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/x509_crl.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/x509_crt.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/x509_csr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/x509write.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/x509write_crt.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "mbedtls/mbedtls-3.6.2/library/x509write_csr.c",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

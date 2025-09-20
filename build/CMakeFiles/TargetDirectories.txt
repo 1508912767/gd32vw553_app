@@ -1,0 +1,4 @@
+C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/build/CMakeFiles/gd32vw553_app.dir
+C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/build/CMakeFiles/openocd_flash.dir
+C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/build/CMakeFiles/edit_cache.dir
+C:/Users/chuan/Desktop/GD32VW553/gd32vw553_app/build/CMakeFiles/rebuild_cache.dir
